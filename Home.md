@@ -8,7 +8,7 @@ Deep Aether is a Forge mod addon for the Aether mod (both of which are only avai
 
 ## Biomes
 
-Aerglow Forest || Blue Aerglow Forest || Aerlavender Fields || Yagroot Swamp || Golden Heights
+Aerglow Forest || Blue Aerglow Forest || Aerlavender Fields || [Yagroot Swamp](https://github.com/RazorDevs/Deep-Aether/wiki/Yagroot-Swamp) || Golden Heights
 
 ## Mobs
 
