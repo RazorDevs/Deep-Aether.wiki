@@ -7,7 +7,7 @@
 
 __Renewable:__ Yes
 
-__Stackable:__ Yes (same species only)
+__Stackable:__ Yes (64) (same species only)
 
 __Tool:__ Axe
 
