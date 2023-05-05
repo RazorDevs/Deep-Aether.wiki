@@ -93,3 +93,15 @@ Golden Oaks spawn here too, but the Conberry trees are unique. Their trunks will
 ## Conberry Wood Set
 
 ![image](https://user-images.githubusercontent.com/107210046/236358980-9e5799d8-b651-419d-bb76-7c1cac351d4c.png)
+
+# Aerlavender Fields
+
+![image](https://user-images.githubusercontent.com/107210046/236359427-4e79a7d8-f7db-4147-9faf-4562c0672db8.png)
+
+Currently the rarest biome in the game, the Aerlavender Fields is very pretty and spacious! Aerlavender spawns everywhere, and while Skyroot trees spawn here, they spawn much less than they do in the normal Aether biome.
+
+## Aerlavender
+
+The flower that spawns everywhere in the Aerlavender Fields biome! Comes in normal and tall varieties! They can be crafted into [Pink Dye](https://minecraft.fandom.com/wiki/Pink_Dye).
+
+![image](https://user-images.githubusercontent.com/107210046/236359839-75821926-64e6-433b-aa0b-7346fb8ce01e.png)
