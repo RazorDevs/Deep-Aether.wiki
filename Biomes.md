@@ -63,4 +63,33 @@ This is the flower of the Aerglow Forest biome! You can get Aerglow Petals from 
 ![image](https://user-images.githubusercontent.com/107210046/236353708-b3b98671-b5ba-423a-9da7-6f7a78364097.png)
 
 ## Roseroot Wood Set
+
 ![image](https://user-images.githubusercontent.com/107210046/236354593-80e30cc7-252d-4c2f-ac85-a8142f67b2f9.png)
+
+# Golden Heights
+
+![image](https://user-images.githubusercontent.com/107210046/236355604-bd6ba58f-1f1b-47bf-97d8-90cff085d91c.png)
+
+Did you want golden delights? You're in for an all-you-can-eat buffet!! Here at the Golden Heights biome, you'll find a beautiful landscape, filled with Golden Oak and Conberry trees, patches of Quicksoil, and a new fruit!
+
+## Golden Grass, Quicksoil patches, and Golden Flowers
+
+This biome comes with a unique grass variant: Golden Grass! The non-block variants come in mini, small, medium, and tall variants! Need an easier way to obtain Quicksoil that won't risk in falling into the [Overworld](https://minecraft.fandom.com/wiki/Overworld)? You're in luck because it's everywhere! You can also obtain the Golden Flower, which can be crafted into [Orange Dye](https://minecraft.fandom.com/wiki/Orange_Dye).
+
+![image](https://user-images.githubusercontent.com/107210046/236356883-64c087d1-1624-41b3-89a4-66b6c4da341b.png)
+
+## Golden Vines and Goldenleaf Berries
+
+This is the food you can get in the Golden Heights biome! The Golden Vines grow on Quicksoil, can grow to be 4 blocks tall, and can be climbed on them just like [Twisting Vines](https://minecraft.fandom.com/wiki/Twisting_Vines)! The Goldenleaf Berries, which are grown off the Golden Vines, will restore 2 bars of hunger.
+
+![image](https://user-images.githubusercontent.com/107210046/236358170-d4ad923f-4c7d-4a57-a2c4-f8eb796921aa.png)
+
+## Conberry Trees
+
+Golden Oaks spawn here too, but the Conberry trees are unique. Their trunks will always split off into 2 at the base, making it look like 2 trees in 1! You will need plenty of space for a tree farm!
+
+![image](https://user-images.githubusercontent.com/107210046/236358477-b651d79c-d0e9-45ac-85ba-b146336e4edc.png)
+
+## Conberry Wood Set
+
+![image](https://user-images.githubusercontent.com/107210046/236358980-9e5799d8-b651-419d-bb76-7c1cac351d4c.png)
