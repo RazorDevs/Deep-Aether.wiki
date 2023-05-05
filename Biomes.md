@@ -98,7 +98,7 @@ Golden Oaks spawn here too, but the Conberry trees are unique. Their trunks will
 
 ![image](https://user-images.githubusercontent.com/107210046/236359427-4e79a7d8-f7db-4147-9faf-4562c0672db8.png)
 
-Currently the rarest biome in the game, the Aerlavender Fields is very pretty and spacious! Aerlavender spawns everywhere, and while Skyroot trees spawn here, they spawn much less than they do in the normal Aether biome.
+Currently the rarest biome in the mod, the Aerlavender Fields is very pretty and spacious! Aerlavender spawns everywhere, and while Skyroot trees spawn here, they spawn much less than they do in the normal Aether biome.
 
 ## Aerlavender
 
