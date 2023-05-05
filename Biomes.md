@@ -33,3 +33,34 @@ This biome comes with Aether Mud, Aether Moss, and Aether Cattails! Aether Mud i
 
 ![image](https://user-images.githubusercontent.com/107210046/236100904-bf0dd49a-3a15-4768-a063-b6ed93c04c40.png)
 ![image](https://user-images.githubusercontent.com/107210046/236102160-e3d37ed4-6fc4-49e7-a81f-336be9e3ae35.png)
+
+# Aerglow Forest and Blue Aerglow Forest
+
+![image](https://user-images.githubusercontent.com/107210046/236350863-1c3f9743-5adf-4022-9d2b-d445a67b6676.png)
+![image](https://user-images.githubusercontent.com/107210046/236351421-7f32aac5-6bb3-4b18-8cf7-ba37f7f38f96.png)
+
+This biome is a rather visually appealing one, with a more 'filled' forest and it glows a little bit in the dark! There's a normal variant, and a variant that only has blue trees!
+
+## Pond Structure
+
+Since large ponds are difficult to spawn in the Aether, the Aerglow Forest biome has a unique island structure that has a pond inside of it! This is where Aerglow Fish spawn!
+
+![image](https://user-images.githubusercontent.com/107210046/236351975-21c38a8f-809d-4c3c-9720-c366d4b30dbb.png)
+![image](https://user-images.githubusercontent.com/107210046/236352424-86baf738-63b2-437d-89da-089ab7996a82.png)
+
+## Roseroot Trees
+
+As you would expect, a unique tree type spawns in the Aerglow Forest biome, the Roseroot tree. Comes in normal and blue variants! Oh, and there's another quirk: they glow in the dark!! Aerglow Petals drop from the Roseroot Flowering Leaves!
+
+![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
+![image](https://user-images.githubusercontent.com/107210046/236353285-f5470ca5-4af2-433b-b20d-3f334030e1b1.png)
+
+## Radiant Orchid
+
+This is the flower of the Aerglow Forest biome! You can get Aerglow Petals from it, and it too glows in the dark!
+
+![image](https://user-images.githubusercontent.com/107210046/236353834-e1bbd9f2-1d2a-404a-98fa-16a71b4e7d81.png)
+![image](https://user-images.githubusercontent.com/107210046/236353708-b3b98671-b5ba-423a-9da7-6f7a78364097.png)
+
+## Roseroot Wood Set
+![image](https://user-images.githubusercontent.com/107210046/236354593-80e30cc7-252d-4c2f-ac85-a8142f67b2f9.png)
