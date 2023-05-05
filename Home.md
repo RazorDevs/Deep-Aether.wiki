@@ -60,7 +60,7 @@ Roseroot Boat ![roseroot_boat](https://user-images.githubusercontent.com/1072100
 
 ### Buckets
 
-Aerglow Fish Bucket ![aerglow_fish_bucket](https://user-images.githubusercontent.com/107210046/236574866-89be6840-c435-4b68-8502-9d0700e1d5df.png) || Skyroot Aerglow Fish Bucket ![skyroot_aerglow_fish_bucket](https://user-images.githubusercontent.com/107210046/236574819-9ebea911-c766-4aa5-81d1-d9bf2167d53b.png) || Virulent Quicksand Bucket ![virulent_quicksand_bucket](https://user-images.githubusercontent.com/107210046/236574769-e1298901-f1e4-48a6-b6b3-8065503558f3.png) || Skyroot Virulent Quicksand Bucket ![skyroot_virulent_quicksand_bucket](https://user-images.githubusercontent.com/107210046/236574734-3fdf178a-c39b-4c3d-938b-75ae40bbb896.png) || Poison Bucket ![Uploading poison_bucket.png…]()
+Aerglow Fish Bucket ![aerglow_fish_bucket](https://user-images.githubusercontent.com/107210046/236574866-89be6840-c435-4b68-8502-9d0700e1d5df.png) || Skyroot Aerglow Fish Bucket ![skyroot_aerglow_fish_bucket](https://user-images.githubusercontent.com/107210046/236574819-9ebea911-c766-4aa5-81d1-d9bf2167d53b.png) || Virulent Quicksand Bucket ![virulent_quicksand_bucket](https://user-images.githubusercontent.com/107210046/236574769-e1298901-f1e4-48a6-b6b3-8065503558f3.png) || Skyroot Virulent Quicksand Bucket ![skyroot_virulent_quicksand_bucket](https://user-images.githubusercontent.com/107210046/236574734-3fdf178a-c39b-4c3d-938b-75ae40bbb896.png) || Poison Bucket ![poison_bucket](https://user-images.githubusercontent.com/107210046/236576747-5f85fc14-dc8f-4ca3-b0d0-b78125f71a30.png)
 
 ### Spawn Eggs
 
