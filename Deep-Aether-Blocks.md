@@ -2,8 +2,8 @@
 
 ## Roseroot Log and Stripped Roseroot Log
 
-![image](https://user-images.githubusercontent.com/107210046/236366524-7a847b61-8e60-4cb1-9223-d4ed197e49e8.png) 
-![image](https://user-images.githubusercontent.com/107210046/236366652-87bb3d4c-4f73-4758-94a8-075ea39d985e.png)
+<img src="https://user-images.githubusercontent.com/107210046/236642858-543cb3cf-ab03-49dc-8144-c02692c3a09b.png" width="250" height="250"> 
+<img src="https://user-images.githubusercontent.com/107210046/236642873-d73a4b55-6ea1-48c9-b987-5594cab295f0.png" width="250" height="250">
 
 __Renewable:__ Yes
 
