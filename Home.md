@@ -34,11 +34,11 @@ Holystone Tiles ![image](https://user-images.githubusercontent.com/107210046/236
 
 ### Ores
 
-Skyjade Ore ![image](https://user-images.githubusercontent.com/107210046/236492695-c7d77131-3ac9-4e17-93ad-450b369d5086.png) || Skyjade Block ![image](https://user-images.githubusercontent.com/107210046/236492660-4281fad8-c3c0-4119-9f17-c3127fd8819a.png) || Divine Debris ![image](https://user-images.githubusercontent.com/107210046/236492757-315344eb-16bc-406a-8372-dc38bdcaf7d0.png) || Block of Cloudium ![image](https://user-images.githubusercontent.com/107210046/236492786-a16e6fd7-7ad3-4157-ae9f-6a15203c84da.png)
+[Skyjade Ore](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Blocks#skyjade-ore) ![skyjade_ore](https://user-images.githubusercontent.com/107210046/236973991-cb754c12-10a7-4ee2-9904-3daf5470917e.png) || [Skyjade Block](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Blocks#block-of-skyjade) ![image](https://user-images.githubusercontent.com/107210046/236492660-4281fad8-c3c0-4119-9f17-c3127fd8819a.png) || [Divine Debris](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Blocks#divine-debris) ![image](https://user-images.githubusercontent.com/107210046/236492757-315344eb-16bc-406a-8372-dc38bdcaf7d0.png) || [Block of Cloudium](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Blocks#block-of-cloudium) ![image](https://user-images.githubusercontent.com/107210046/236492786-a16e6fd7-7ad3-4157-ae9f-6a15203c84da.png)
 
 ### Miscellaneous
 
-Poison ![image](https://user-images.githubusercontent.com/107210046/236492989-ae0ebe3f-68fc-4192-ae33-b9f1181e630d.png)
+[Poison](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Blocks#poison) ![image](https://user-images.githubusercontent.com/107210046/236492989-ae0ebe3f-68fc-4192-ae33-b9f1181e630d.png)
 
 ## Deep Aether Items
 
