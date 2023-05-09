@@ -69,6 +69,8 @@ A block made up of Cloudium Ingots. Is very sturdy and can be used for both deco
 
 # Miscellaneous
 
+## Poison
+
 <img src="https://user-images.githubusercontent.com/107210046/236969173-b9a910b2-8352-4aae-801d-2ed1ebda6a90.png" width="250" height="250">
 
 ### Description
