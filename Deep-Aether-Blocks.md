@@ -17,6 +17,142 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 # Stone Blocks
 
+## Aseterite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/234f00f4-069f-4c24-bc7c-44658c2730d8" width="250" height="250">
+
+### Description
+
+A stone variant in the Aether that spawns similarly to [Granite](https://minecraft.fandom.com/wiki/Granite), [Andesite](https://minecraft.fandom.com/wiki/Andesite), and [Diorite](https://minecraft.fandom.com/wiki/Diorite).
+
+### Images
+
+#### Aseterite Spawn
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/326f5b29-3666-457c-84c2-8f764980d595)
+
+## Aseterite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b4041072-50c2-4a6c-9b12-0caa51427038" width="250" height="250">
+
+### Description
+
+An Aseterite clock that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Aseterite = 4 Aseterite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0ab4b444-45a7-4e69-b6f0-a0767397484e" width="276" height="138">
+
+### Stonecutting
+
+1 Aseterite = 1 Aseterite Stair
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e50893b5-eeb9-4d18-91c0-525aee81b960" width="215" height="100">
+
+## Aseterite Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c7495f68-3e78-4753-87c8-fd1ffb10cc13" width="250" height="250">
+
+### Description
+
+An Aseterite block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Aseterite = 6 Aseterite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d8ba70ee-36fa-4f19-8f27-e6eda82c4680" width="276" height="138">
+
+### Stonecutting
+
+1 Aseterite = 2 Aseterite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/95de85e2-0223-466f-b558-d5b0ad931a71" width="215" height="100">
+
+## Aseterite Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2b1a3626-f21f-403a-9e2d-350b51b47ecd" width="250" height="250">
+
+### Description
+
+A wall of Aseterite that can be used for defense! Protect yourself from those pesky enemies and intruders.
+
+### Crafting
+
+6 Aseterite = 6 Aseterite Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c409c10a-0c1a-4a69-97e1-be9a6813d6e4" width="276" height="138">
+
+### Stonecutting
+
+1 Aseterite = 1 Aseterite Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a6a7c33d-adfd-43fb-85af-74ccbfb3425f" width="215" height="100">
+
+## Polished Aseterite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/3f172742-4272-4cb1-9b86-2e55867aeeaa" width="250" height="250">
+
+### Description
+
+The polished version of Aseterite. Can be used for decoration.
+
+### Crafting
+
+4 Aseterite = 4 Polished Aseterite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/cc812943-0e8d-48a5-a02f-3fe6ce7a80df" width="276" height="138">
+
+### Stonecutting
+
+1 Aseterite = 1 Polished Aseterite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b14af998-72e4-4afd-89c9-3eec94c4f649" width="215" height="100">
+
+## Polished Aseterite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ed97a022-6adb-40f6-b280-2d89249eea29" width="250" height="250">
+
+### Description
+
+A Polished Aseterite clock that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Polished Aseterite = 4 Polished Aseterite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5e026fd8-0fcf-4912-98e3-bc99798870e8" width="276" height="138">
+
+### Stonecutting
+
+1 Aseterite or 1 Polished Aseterite = 1 Polished Aseterite Stair
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/bbca00e8-a6b0-4dba-842c-49c0b5ed9f48" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0674f8dd-c3e9-4e48-a796-aa4ecc8eac65" width="215" height="100">
+
+## Polished Aseterite Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6f53b4fd-4219-401d-9081-6ff2eba4ee06" width="250" height="250">
+
+### Description
+
+A Polished Aseterite block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Polished Aseterite = 6 Polished Aseterite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1f23ea7a-4200-4f83-9d49-f89a401bd85e" width="276" height="138">
+
+### Stonecutting
+
+1 Aseterite or 1 Polished Aseterite = 2 Polished Aseterite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5b44fbc8-9fec-40a8-a499-997e4bf12ed6" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/144af396-66bb-41e2-b15f-9677840088df" width="215" height="100">
+
 ## Clorite
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5b89bcb3-78e4-4cc9-bef9-28b2c98aa936" width="250" height="250">
