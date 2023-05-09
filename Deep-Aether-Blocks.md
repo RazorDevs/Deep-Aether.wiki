@@ -15,6 +15,110 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
 
+# Dirt and Mud Blocks
+
+## Virulent Quicksand
+
+<img src="https://cdn.discordapp.com/attachments/983858839269036053/1101871030882021456/IB104PyMhQAAAABJRU5ErkJggg.png" width="250" height="250">
+
+### Description
+
+Just like [Powder Snow](https://minecraft.fandom.com/wiki/Powder_Snow), Virulent Quicksand is a dangerous block that will suck you in and suffocate you! Spawns in the Yagroot Forest alongside Aether Mud. Can only be obtained via a [Bucket](https://minecraft.fandom.com/wiki/Bucket) or a Skyroot Bucket.
+
+### Images
+
+#### Virulent Quicksand
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/9cbd18ec-f877-4f3f-8710-3137ccb8b18a)
+
+#### Inside of the block
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/6ff8ccbe-e3da-4438-8069-c799a5208811)
+
+## Aether Mud
+
+<img src="https://cdn.discordapp.com/attachments/1104783851311595570/1104797675666284645/weGm7v8RTz7XQAAAABJRU5ErkJggg.png" width="250" height="250">
+
+### Description
+
+Aether Mud mixed with Water to create Aether Mud! Is found everywhere in the Yagroot Swamp biome. Is the Aether equivalent to [Mud](https://minecraft.fandom.com/wiki/Mud).
+
+### Images
+
+#### Aether Mud spawn
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/9cbd18ec-f877-4f3f-8710-3137ccb8b18a)
+
+## Packed Aether Mud
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6f144169-6077-4e2b-b57f-d0b83b988a91" width="250" height="250">
+
+### Description
+
+Aether Mud that has been condensed and packed thanks to combining it with natural material. It's also the Aether Equivalent of [Packed Mud](https://minecraft.fandom.com/wiki/Packed_Mud).
+
+### Crafting
+
+1 Aether Mud + 1 Aerglow Petal = 1 Packed Aether Mud
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0e11f0f5-2073-4af9-be4d-d8aa084627f6" width="276" height="138">
+
+## Aether Mud Bricks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/62d7d4f6-8648-4aae-8d7a-8c497da4cba3" width="250" height="250">
+
+### Description
+
+Crafted from Aether Mud, this is the Aether equivalent of [Mud Bricks](https://minecraft.fandom.com/wiki/Mud_Bricks).
+
+### Crafting
+
+4 Packed Aether Mud = 4 Aether Mud Bricks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8dc53017-5301-4769-854c-f12cca23d816" width="276" height="138">
+
+## Aether Mud Brick Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5ba44a13-37b7-4914-9194-2e9405b3d387" width="250" height="250">
+
+### Description
+
+An Aether Mud Bricks block that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Aether Mud Bricks = 4 Aether Mud Brick Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/84f3b3a7-c590-4461-a9d3-26cb48a38d0b" width="276" height="138">
+
+## Aether Mud Brick Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ec6c9c70-4430-42f7-b0f0-b7424864cc6d" width="250" height="250">
+
+### Description
+
+An Aether Mud Bricks block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Aether Mud Bricks = 6 Aether Mud Brick Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c2f324d1-d27b-42c6-ba7c-d6324ecfe879" width="276" height="138">
+
+## Aether Mud Brick Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/39b00ad8-fb10-4ae4-84c5-50f78d3da6de" width="250" height="250">
+
+### Description
+
+A wall of Holystone Tiles that can be used for defense! Protect yourself from those pesky enemies and intruders.
+
+### Crafting
+
+6 Aether Mud Bricks = 6 Aether Mud Brick Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/9ca95ea0-0257-4b0a-ad8b-649a307855e3" width="276" height="138">
+
 # Stone Blocks
 
 ## Holystone Tiles
