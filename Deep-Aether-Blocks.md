@@ -15,6 +15,90 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
 
+# Stone Blocks
+
+## Polished Clorite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5d164895-fa7c-421c-9208-b6c97e63df4a" width="250" height="250">
+
+### Description
+
+The polished version of Clorite. Can be used for decoration.
+
+### Crafting
+
+4 Clorite = 4 Polished Clorite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d8de34c6-0de0-46a1-ae32-9f10c0e2c67a" width="276" height="138">
+
+### Stonecutting
+
+1 Clorite = 1 Polished Clorite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/875ee1ea-a002-4944-adf5-bda9360c33e0" width="215" height="100">
+
+## Polished Clorite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1c4fef5b-06b9-441c-a8de-a45fa4cea80c" width="250" height="250">
+
+### Description
+
+A Polished Clorite clock that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Polished Clorite = 4 Polished Clorite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/eec340ff-b4b0-4084-95aa-7afba17d9b25" width="276" height="138">
+
+### Stonecutting
+
+1 Clorite or 1 Polished Clorite = 1 Polished Clorite Stair
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/be1d6ed0-54ce-435b-89c5-f4a525ecce05" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5effa206-5785-4689-8622-960fd5007bbf" width="215" height="100">
+
+## Polished Clorite Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/422a5590-9ab6-4ee7-93b0-37a49423d3b6" width="250" height="250">
+
+### Description
+
+A Polished Clorite block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Polished Clorite = 6 Polished Clorite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2ce8401a-b939-4751-971b-eb639401919f" width="276" height="138">
+
+### Stonecutting
+
+1 Clorite or 1 Polished Clorite = 2 Polished Clorite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/3dcb36de-9159-445e-8cbd-f08ef3dba965" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/38be2bac-50d4-41e3-9450-1a5275c004b6" width="215" height="100">
+
+## Clorite Pillar
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/eba36567-cce0-4297-8162-efbc85e95667" width="250" height="250">
+
+### Description
+
+A pillar block made of Clorite. Can be used for decoration purposes.
+
+### Crafting
+
+2 Clorite Slabs = 1 Clorite Pillar
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f4d493e7-0adf-4d0d-961d-5d516eeda326" width="276" height="138">
+
+### Stonecutting
+
+Clorite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ab022e26-9ba4-4692-9d5f-f22165ef8ef7" width="215" height="100">
+
 # Ores
 
 ## Skyjade Ore
