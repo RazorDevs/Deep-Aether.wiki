@@ -17,6 +17,179 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 # Stone Blocks
 
+## Holystone Tiles
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/20be8054-9c9b-409f-96c1-d359f566f770" width="250" height="250">
+
+### Description
+
+An improved version of Holystone Bricks that look more visually appealing. Can be used for decoration.
+
+### Crafting
+
+4 Holystone Bricks = 1 Holystone Tiles
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/319b827f-1837-4970-b7e2-ddd24c937a94" width="276" height="138">
+
+### Stonecutting
+
+1 Holystone or 1 Holystone Bricks = 1 Holystone Tiles
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/7bb8d806-4998-4f75-99de-98e7fbe7c3e1" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2439ff72-df22-42ca-9b5d-ba37240adc82" width="215" height="100">
+
+## Holystone Tile Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/41c03c1b-ab18-4671-8a05-273942e8ab13" width="250" height="250">
+
+### Description
+
+A Holystone Tiles block that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Holystone Tiles = 4 Holystone Tile Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/12ca636e-c5ca-4d74-b4e5-b01049dc0d16" width="276" height="138">
+
+### Stonecutting
+
+1 Holystone Tiles or 1 Holystone or 1 Holystone Bricks = 1 Holystone Tile Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f26c6b24-d57a-4f34-bc39-9a4abad9296e" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2c066e13-2621-4f44-bfee-1667ade74787" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/cb6e3b3a-c4a2-438b-9506-654a0e695717" width="215" height="100">
+
+## Holystone Tile Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a7d8847b-5cba-4e49-abc5-827c0cfca8e8" width="250" height="250">
+
+### Description
+
+A Holystone Tiles block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Holystone Tiles = 6 Holystone Tile Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/53e30b3d-47da-4d36-a17a-d4f29c3f3ebf" width="276" height="138">
+
+### Stonecutting
+
+1 Holystone Tiles or 1 Holystone or 1 Holystone Bricks = 2 Holystone Tile Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6efd6692-572c-4158-b4e0-2df060e52805" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f9ff2530-97b9-41f7-953c-5159f73c9cd7" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1ae04659-e952-4cb7-8518-140bd03bfdc6" width="215" height="100">
+
+## Holystone Tile Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e1887e7c-91be-419e-a292-15569aad9f4d" width="250" height="250">
+
+### Description
+
+A wall of Holystone Tiles that can be used for defense! Protect yourself from those pesky enemies and intruders.
+
+### Crafting
+
+6 Holystone Tiles = 6 Holystone Tile Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2f6a8759-dad3-4b4d-ae20-3f696365b8bb" width="276" height="138">
+
+### Stonecutting
+
+1 Holystone Tiles or 1 Holystone or 1 Holystone Bricks = 1 Holystone Tile Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/abec1392-2547-41ff-9315-bfe4f063f9d6" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/178308ed-261c-4531-851d-04d81390547a" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/85a80be7-0287-40ff-aa24-622154c149ab" width="215" height="100">
+
+## Mossy Holystone Tiles
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/31c25b8e-92a0-4162-af9f-9faf555a6058" width="250" height="250">
+
+### Description
+
+The mossy variant of Holystone Tiles. Can be used for decoration.
+
+### Crafting
+
+1 Holystone Tiles + 1 [Moss Block](https://minecraft.fandom.com/wiki/Moss_Block) or 1 Holystone Tiles + 1 [Vine](https://minecraft.fandom.com/wiki/Vines) or 4 Mossy Holystone or 1 Holystone Tiles + 1 Aether Moss Block = 1 Mossy Holystone Tiles
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/175a06af-d766-46ed-b40d-7c06e5d18d3b" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c584e140-05c7-4198-867f-dcf880460206" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ca265777-1642-477e-8a78-de465ec759cf" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4b200af6-ec1c-4417-83d7-a07f4c5cce73" width="276" height="138">
+
+### Stonecutting
+
+1 Mossy Holystone = 1 Mossy Holystone Tiles
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/dfb5510f-5c34-46d3-a2c9-ff98dc483030" width="215" height="100">
+
+## Mossy Holystone Tile Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/266317b4-698e-4bbc-82cb-67cda39dc0e4" width="250" height="250">
+
+### Description
+
+A Mossy Holystone Tiles block that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Mossy Holystone Tiles = 4 Mossy Holystone Tile Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2b2908c6-b90c-4b1a-b17c-b23a83cd17d9" width="276" height="138">
+
+### Stonecutting
+
+1 Mossy Holystone Tiles or 1 Mossy Holystone = 1 Mossy Holystone Tile Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/07c9e444-db62-4375-9191-3cae0d166a19" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a1e742ae-1a92-4307-a76b-9bde08c5d7f2" width="215" height="100">
+
+## Mossy Holystone Tile Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b0e3d5ce-5a76-4e3c-a820-33411a946c18" width="250" height="250">
+
+### Description
+
+A Mossy Holystone Tiles block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Mossy Holystone Tiles = 6 Mossy Holystone Tile Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ebb6ede7-0107-4d7e-9e1e-ce01c0dc283f" width="276" height="138">
+
+### Stonecutting
+
+1 Mossy Holystone Tiles or 1 Mossy Holystone = 2 Mossy Holystone Tile Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/cb85b8a5-9103-491f-ba1f-fa7c32383034" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/923a5bd7-c361-4f5d-ba2d-e2fcad3dbb5b" width="215" height="100">
+
+## Mossy Holystone Tile Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/61199a83-ab13-43d4-997f-ad2452ad46a8" width="250" height="250">
+
+### Description
+
+A wall of Mossy Holystone Tiles that can be used for defense! Protect yourself from those pesky enemies and intruders.
+
+### Crafting
+
+6 Mossy Holystone Tiles = 6 Mossy Holystone Tile Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b9f0070d-8ed9-47f6-8b98-e3658b240a79" width="276" height="138">
+
+### Stonecutting
+
+1 Mossy Holystone Tiles or 1 Mossy Holystone = 1 Mossy Holystone Tile Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/dcbbae88-55d1-492e-bff5-cdcc2e43afe0" width="215" height="100">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/28f79d51-de9a-4ecb-b123-5ff01f6f3918" width="215" height="100">
+
 ## Aseterite
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/234f00f4-069f-4c24-bc7c-44658c2730d8" width="250" height="250">
