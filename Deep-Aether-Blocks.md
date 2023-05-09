@@ -17,6 +17,80 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 # Stone Blocks
 
+## Clorite
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5b89bcb3-78e4-4cc9-bef9-28b2c98aa936" width="250" height="250">
+
+### Description
+
+A stone variant in the Aether that spawns similarly to [Granite](https://minecraft.fandom.com/wiki/Granite), [Andesite](https://minecraft.fandom.com/wiki/Andesite), and [Diorite](https://minecraft.fandom.com/wiki/Diorite).
+
+### Images
+
+#### Clorite Spawn
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/2921ddab-1586-44e4-b4f2-4a93d8c15777)
+
+## Clorite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/dbbb8419-58c9-428f-8592-41ccef78a09e" width="250" height="250">
+
+### Description
+
+A Clorite clock that has been cut into stairs! Used for decoration purposes or getting around more easily.
+
+### Crafting
+
+6 Clorite = 4 Clorite Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/10501132-7e5a-4f0a-85b9-e6ce4df635e0" width="276" height="138">
+
+### Stonecutting
+
+1 Clorite = 1 Clorite Stair
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0107c9a0-4d93-4be1-86d3-e2da821bf99d" width="215" height="100">
+
+## Clorite Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f4af95d6-913e-46d1-b45d-14fda526ade4" width="250" height="250">
+
+### Description
+
+A Clorite block that has been cut in half! Used for decoration purposes.
+
+### Crafting
+
+3 Clorite = 6 Clorite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0e6fb127-8562-47a8-8697-7c7f84fa5e9a" width="276" height="138">
+
+### Stonecutting
+
+1 Clorite = 2 Clorite Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/07091b08-a3be-4086-a7d3-9ac3d2c610b1" width="215" height="100">
+
+## Clorite Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4ac14984-968c-461c-b80d-670d67c89d93" width="250" height="250">
+
+### Description
+
+A wall of Clorite that can be used for defense! Protect yourself from those pesky enemies and intruders.
+
+### Crafting
+
+6 Clorite = 6 Clorite Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c7ee88e8-39ba-49e1-8d3d-5fe309565de1" width="276" height="138">
+
+### Stonecutting
+
+1 Clorite = 1 Clorite Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5dad914f-e0db-42b8-8953-1315be3801ee" width="215" height="100">
+
 ## Polished Clorite
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5d164895-fa7c-421c-9208-b6c97e63df4a" width="250" height="250">
