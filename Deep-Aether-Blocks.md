@@ -305,7 +305,7 @@ A pillar block made of Clorite. Can be used for decoration purposes.
 
 ### Stonecutting
 
-Clorite
+1 Clorite = 1 Clorite Pillar
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ab022e26-9ba4-4692-9d5f-f22165ef8ef7" width="215" height="100">
 
