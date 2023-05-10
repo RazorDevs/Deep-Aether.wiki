@@ -41,7 +41,7 @@ Just like [Powder Snow](https://minecraft.fandom.com/wiki/Powder_Snow), Virulent
 
 ### Description
 
-Aether Mud mixed with Water to create Aether Mud! Is found everywhere in the Yagroot Swamp biome. Is the Aether equivalent to [Mud](https://minecraft.fandom.com/wiki/Mud).
+Aether Dirt mixed with Water to create Aether Mud! Is found everywhere in the Yagroot Swamp biome. Is the Aether equivalent to [Mud](https://minecraft.fandom.com/wiki/Mud).
 
 ### Images
 
