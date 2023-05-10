@@ -131,7 +131,7 @@ An improved version of Holystone Bricks that look more visually appealing. Can b
 
 ### Crafting
 
-4 Holystone Bricks = 1 Holystone Tiles
+4 Holystone Bricks = 4 Holystone Tiles
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/319b827f-1837-4970-b7e2-ddd24c937a94" width="276" height="138">
 
