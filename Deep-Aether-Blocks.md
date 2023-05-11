@@ -17,6 +17,20 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 # Grass and Plant Blocks
 
+## Aerglow Petal Block
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a60f568e-4fdf-483a-b6e8-9ceac854d0b6" width="250" height="250">
+
+### Description
+
+A jumble of Aerglow Petals that can be crafted into a block that glows in the dark! Although not as much as a [Torch](https://minecraft.fandom.com/wiki/Torch) or [Glowstone](https://minecraft.fandom.com/wiki/Glowstone) though; but is useful for dim lighting.
+
+### Crafting
+
+4 Aerglow Petals = 1 Aerglow Block
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c919e55a-072e-40a1-b78b-53270fb9a011" width="276" height="138">
+
 ## Aether Moss Block and Aether Moss Carpet
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/17ad7ed1-e228-46fe-99b8-d50a57f9685e" width="250" height="250">
@@ -24,7 +38,7 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ### Description
 
-The Aether Equivalent to [Moss Block](https://minecraft.fandom.com/wiki/Moss_Block) and [Moss Carpet](https://minecraft.fandom.com/wiki/Moss_Carpet) that spawns in the Yagroot Swamp biome. You can [Bone Meal](https://minecraft.fandom.com/wiki/Bone_Meal) it, and it'll not only spawn grass and plants, but also 'infect' other blocks. Trees can be grown on it too.
+The Aether Equivalent to [Moss Block](https://minecraft.fandom.com/wiki/Moss_Block) and [Moss Carpet](https://minecraft.fandom.com/wiki/Moss_Carpet) that spawns in the Yagroot Swamp biome. You can [Bone Meal](https://minecraft.fandom.com/wiki/Bone_Meal) it, and it'll not only spawn grass and plants but also 'infect' other blocks. Trees can be grown on it too.
 
 ### Crafting
 
@@ -40,7 +54,7 @@ The Aether Equivalent to [Moss Block](https://minecraft.fandom.com/wiki/Moss_Blo
 
 ## Radiant Orchid
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1e75009b-95bb-4931-845e-091ec46900aa)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/65ccd52e-2c2f-4a87-aba6-faba92392014)
 
 ### Description
 
@@ -50,11 +64,11 @@ A flower that spawns exclusively in the Aerglow Forest and Blue Aerglow Forest b
 
 #### Daytime
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e607eddc-8582-4de6-81a7-dacb07f53d7c)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/7fd83366-9080-4433-a4cf-895eaff15c07)
 
 #### Nighttime
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/17ad7ed1-e228-46fe-99b8-d50a57f9685e)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e5309144-4ad5-45be-a9e7-3842bc1add59)
 
 ## Aerlavender (Normal and Tall)
 
