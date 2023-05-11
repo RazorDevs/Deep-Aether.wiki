@@ -15,6 +15,58 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
 
+# Grass and Plant Blocks
+
+## Aerlavender (Normal and Tall)
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/c675e605-d784-41e9-b314-1e3d841fdb30)
+
+### Description
+
+This is a beautiful plant that spawns exclusively in the Aerlavender Fields biome. Comes in 2 sized variants, and can be crafted into [Pink Dye](https://minecraft.fandom.com/wiki/Pink_Dye).
+
+### Images
+
+#### Aerlavender Fields
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/57dd0ae8-f635-4d74-b60d-3bdb14fa0191)
+
+## Aether Cattails (Normal and Tall)
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/be827dce-2f39-416a-8019-af1a61f74a35)
+
+### Description
+
+They are a flowering plant that spawns on top of Aether Mud exclusively in the Yagroot Swamp biome. They can be crafted into [Cyan Dye](https://minecraft.fandom.com/wiki/Cyan_Dye).
+
+### Images
+
+#### Naturally-spawning Aether Cattails
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/99b67593-2e45-4e05-9f99-850150e3aed3)
+
+## Golden Grass Block and Golden Dirt Path
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6190cc63-04f9-40b7-8081-e7d3d4e18f7c" width="500" height="250">
+
+### Description
+
+A variant of Aether Grass that spawns in the Golden Heights biome, not to be confused with Enchanted Aether Grass, as it has a slightly different color and overall look. If you right-click on it with a shovel, it will turn into a [Dirt Path](https://minecraft.fandom.com/wiki/Dirt_Path) variant that's also unique to Golden Grass.
+
+## Golden Grass
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/f32da23b-321a-4210-8e94-3f1b851b76be)
+
+### Description
+
+The strands of grass that spawn in the Golden Heights biome. Comes in 4 variants: Mini, Short, Medium, and Tall, all of which can be brought to the next growth stage with [Bone Meal](https://minecraft.fandom.com/wiki/Bone_Meal). Once broken, there's a chance that you will receive Golden Grass Seeds.
+
+### Images
+
+#### Golden Grass where it naturally spawns
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/39acef64-fe41-4955-9aa7-e23865127819)
+
 # Dirt and Mud Blocks
 
 ## Virulent Quicksand
