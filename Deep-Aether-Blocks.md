@@ -17,6 +17,45 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 # Grass and Plant Blocks
 
+## Aether Moss Block and Aether Moss Carpet
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/17ad7ed1-e228-46fe-99b8-d50a57f9685e" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/165d98d0-6790-49f9-b4f4-4a54a2e48ee1" width="250" height="250">
+
+### Description
+
+The Aether Equivalent to [Moss Block](https://minecraft.fandom.com/wiki/Moss_Block) and [Moss Carpet](https://minecraft.fandom.com/wiki/Moss_Carpet) that spawns in the Yagroot Swamp biome. You can [Bone Meal](https://minecraft.fandom.com/wiki/Bone_Meal) it, and it'll not only spawn grass and plants, but also 'infect' other blocks. Trees can be grown on it too.
+
+### Crafting
+
+1 Aether Moss Block = 3 Aether Moss Carpets
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ddbd7fbd-8ceb-4b69-a6ea-00c90f0135c0" width="276" height="138">
+
+### Images
+
+#### Aether Moss in the Yagroot Swamp
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/8e8134b7-f48e-42dd-b17f-43edc2179033)
+
+## Radiant Orchid
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1e75009b-95bb-4931-845e-091ec46900aa)
+
+### Description
+
+A flower that spawns exclusively in the Aerglow Forest and Blue Aerglow Forest biomes, and glows in the dark! Can be used to craft Aerglow Petals.
+
+### Images
+
+#### Daytime
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e607eddc-8582-4de6-81a7-dacb07f53d7c)
+
+#### Nighttime
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/17ad7ed1-e228-46fe-99b8-d50a57f9685e)
+
 ## Aerlavender (Normal and Tall)
 
 ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/c675e605-d784-41e9-b314-1e3d841fdb30)
