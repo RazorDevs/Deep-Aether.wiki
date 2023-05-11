@@ -106,6 +106,20 @@ They are a flowering plant that spawns on top of Aether Mud exclusively in the Y
 
 A variant of Aether Grass that spawns in the Golden Heights biome, not to be confused with Enchanted Aether Grass, as it has a slightly different color and overall look. If you right-click on it with a shovel, it will turn into a [Dirt Path](https://minecraft.fandom.com/wiki/Dirt_Path) variant that's also unique to Golden Grass.
 
+## Golden Flower
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/7f143d06-697e-413a-b827-e2405a6078ee)
+
+### Description
+
+A flower that spawns exclusively in the Golden Heights biome. Can be used to craft [Orange Dye](https://minecraft.fandom.com/wiki/Orange_Dye).
+
+### Images
+
+#### Golden Heights
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/a3df3c62-169a-4820-96d2-235eb5649418)
+
 ## Golden Grass
 
 ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/f32da23b-321a-4210-8e94-3f1b851b76be)
