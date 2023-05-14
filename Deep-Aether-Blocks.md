@@ -42,7 +42,7 @@ The Aether Equivalent to [Moss Block](https://minecraft.fandom.com/wiki/Moss_Blo
 
 ### Crafting
 
-1 Aether Moss Block = 3 Aether Moss Carpets
+3 Aether Moss Blocks = 3 Aether Moss Carpets
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ddbd7fbd-8ceb-4b69-a6ea-00c90f0135c0" width="276" height="138">
 
