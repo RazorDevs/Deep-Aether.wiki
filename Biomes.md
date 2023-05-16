@@ -53,14 +53,14 @@ Since large ponds are difficult to spawn in the Aether, the Aerglow Forest biome
 As you would expect, a unique tree type spawns in the Aerglow Forest biome, the Roseroot tree. Comes in normal and blue variants! Oh, and there's another quirk: they glow in the dark!! Aerglow Petals drop from the Roseroot Flowering Leaves!
 
 ![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
-![image](https://user-images.githubusercontent.com/107210046/236353285-f5470ca5-4af2-433b-b20d-3f334030e1b1.png)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/556eee88-c899-45c6-b069-140d5a5533ec)
 
 ## Radiant Orchid
 
 This is the flower of the Aerglow Forest biome! You can get Aerglow Petals from it, and it too glows in the dark!
 
 ![image](https://user-images.githubusercontent.com/107210046/236353834-e1bbd9f2-1d2a-404a-98fa-16a71b4e7d81.png)
-![image](https://user-images.githubusercontent.com/107210046/236353708-b3b98671-b5ba-423a-9da7-6f7a78364097.png)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/5c1dd235-fd8c-4d2d-9e4f-f358afcf24cc)
 
 ## Roseroot Wood Set
 
