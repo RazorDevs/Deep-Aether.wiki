@@ -54,6 +54,7 @@ As you would expect, a unique tree type spawns in the Aerglow Forest biome, the 
 
 ![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
 ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/556eee88-c899-45c6-b069-140d5a5533ec)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/b2492ca1-b60d-4493-b581-9cd7367641b0)
 
 ## Radiant Orchid
 
@@ -61,6 +62,7 @@ This is the flower of the Aerglow Forest biome! You can get Aerglow Petals from 
 
 ![image](https://user-images.githubusercontent.com/107210046/236353834-e1bbd9f2-1d2a-404a-98fa-16a71b4e7d81.png)
 ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/5c1dd235-fd8c-4d2d-9e4f-f358afcf24cc)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/353bf418-a84e-448a-8a03-333ae981e019)
 
 ## Roseroot Wood Set
 
