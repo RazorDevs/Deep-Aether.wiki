@@ -69,6 +69,7 @@ A flower that spawns exclusively in the Aerglow Forest and Blue Aerglow Forest b
 #### Nighttime
 
 ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/5e3027a5-6837-4931-8a6c-9b5bbb029b38)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/5d089704-1836-407d-836b-2e06195bd22e)
 
 ## Aerlavender (Normal and Tall)
 
