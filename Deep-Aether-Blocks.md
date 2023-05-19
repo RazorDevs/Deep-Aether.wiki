@@ -175,7 +175,7 @@ A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Conberry 
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8c50a097-e840-49d3-a515-d09fa798bbbe" width="276" height="138">
 
-### Conberry Wall and Stripped Conberry Wall
+## Conberry Wall and Stripped Conberry Wall
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b3084710-0784-47f0-a47f-c03c1686f26a" width="250" height="250">
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/eb039647-3489-4f0c-994e-2c344470fe40" width="250" height="250">
