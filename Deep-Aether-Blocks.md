@@ -15,9 +15,6 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
 
-
-
-
 ## Cruderoot Log and Stripped Cruderoot Log
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6b59c5e7-e1ca-43df-9eec-b0fd0ebb4989" width="250" height="250"> 
@@ -235,10 +232,6 @@ The sapling that is dropped from Cruderoot trees, and grows into them. They have
 #### Cruderoot Tree
 
 ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1385e24e-bed4-40ac-839c-e45881143237)
-
-
-
-
 
 ## Conberry Log and Stripped Conberry Log
 
