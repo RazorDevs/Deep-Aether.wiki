@@ -15,7 +15,232 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
 
-## Conberry Log and Conberry Roseroot Log
+
+
+
+## Cruderoot Log and Stripped Cruderoot Log
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6b59c5e7-e1ca-43df-9eec-b0fd0ebb4989" width="250" height="250"> 
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/7f9d8ece-899a-4462-988b-44f4cfee04c0" width="250" height="250">
+
+### Description
+
+The Cruderoot Log can be found naturally in [Cruderoot Trees](https://github.com/RazorDevs/Deep-Aether/wiki/Biomes#cruderoot-trees). Right-click on it with an axe to get the stripped variant!
+
+### Images
+
+#### Cruderoot Trees (where the wood comes from)
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/4c28537f-86ed-48e0-850d-5bbba91546af)
+
+## Cruderoot Wood and Stripped Cruderoot Wood
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/89b00ce5-884f-411b-a37a-90279046d655" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/775d2ed8-e8c6-4a10-a705-feea789ae81a" width="250" height="250">
+
+### Description
+
+Cruderoot Logs that look more "smooth". Right-click on it to obtain the stripped variant.
+
+#### Crafting
+
+4 Cruderoot Logs = 3 Cruderoot Wood or 4 Stripped Cruderoot Logs = 3 Stripped Cruderoot Wood
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b37435d6-8a42-4e84-bbe2-57ddc9dda9f3" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f5c9c76b-b7c9-4188-99c6-949cbfd6ad89" width="276" height="138">
+
+## Cruderoot Planks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d4a3e066-377f-43a1-8824-f1603b5f6532" width="250" height="250">
+
+### Description
+
+The plank version of Cruderoot Wood. Is used for decoration.
+
+### Crafting
+
+1 Cruderoot Log or 1 Cruderoot Wood or 1 Stripped Cruderoot Log or 1 Stripped Cruderoot Wood = 4 Cruderoot Planks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6c1fc894-d450-4e15-800b-4aa21026bdac" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/938d9078-eb3b-4aa1-9683-065ef86408aa" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/9b25e263-9079-4405-b9d8-afddaf20e74c" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fe3b87ad-e9e2-4b66-9b4e-7461c732704f" width="276" height="138">
+
+## Cruderoot Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fbe9373b-eedb-403d-b2fb-088d15b350cf" width="250" height="250">
+
+### Description
+
+Cruderoot Planks that have been adjusted to make walking upwards much easier!
+
+### Crafting
+
+6 Cruderoot Planks = 4 Cruderoot Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/dcdc6b82-ecf7-4882-9eb4-9780b2365a9e" width="276" height="138">
+
+## Cruderoot Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d5a066e7-f3c3-4f5a-af8a-e2b3262c10c7" width="250" height="250">
+
+### Description
+
+A Cruderoot Plank block that has been cut in half for efficiency and to save room.
+
+### Crafting
+
+3 Cruderoot Planks = 6 Cruderoot Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e023b258-4433-484f-b56f-5d4a697a3b97" width="276" height="138">
+
+## Cruderoot Fence
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/10f44103-4179-4b0d-a5ab-8d178575049b)
+
+### Description
+
+A construct that looks both visually appealing and keeps mobs out!
+
+### Crafting
+
+4 Cruderoot Planks + 2 Skyroot Sticks = 3 Cruderoot Fences
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d312198a-d2c4-45b7-a5e7-79811f6cb347" width="276" height="138">
+
+## Cruderoot Fence Gate
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/5f1bd124-9af9-43b7-9158-5ad63461d466)
+
+### Description
+
+A gate to your land in the form of a fence. Keeps players in and undesirable mobs out!
+
+### Crafting
+
+4 Skyroot Sticks + 2 Cruderoot Planks = 1 Cruderoot Fence Gate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/feb7c045-b4f0-4644-9255-de2382690535" width="276" height="138">
+
+## Cruderoot Door
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e0c930da-4491-4ffb-94f8-76778b02ab59)
+
+### Description
+
+A door made of Cruderoot wood. Used as a doorway for players and to keep out those pesky hostile mobs.
+
+### Crafting
+
+6 Cruderoot Planks = 3 Cruderoot Doors
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ed802546-cfe2-446c-b1e3-9f08fb0b2b2f" width="276" height="138">
+
+## Cruderoot Trapdoor
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b269edba-51a0-4036-b666-8272d92f6c11" width="250" height="250">
+
+### Description
+
+A trapdoor made of Cruderoot wood. Used as a doorway for floors!
+
+### Crafting
+
+6 Cruderoot Planks = 2 Cruderoot Trapdoors
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c9fde839-0ee4-4dbe-9d7b-7ed21c1482c9" width="276" height="138">
+
+## Cruderoot Pressure Plate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/19970476-a928-41fc-9e9b-4cb78ff47659" width="250" height="250">
+
+### Description
+
+A [Pressure Plate](https://minecraft.fandom.com/wiki/Pressure_Plate) that is made from Cruderoot Planks. Emits a [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust) signal when pressed on.
+
+### Crafting
+
+2 Cruderoot Planks = 1 Cruderoot Pressure Plate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/02aff9d9-2b57-4c55-b731-78c263116c0b" width="276" height="138">
+
+## Cruderoot Button
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/bca2e818-87b6-4ccc-b03e-729fcd796ac4)
+
+### Description
+
+A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Cruderoot Planks. Emits a [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust) signal when pressed on.
+
+### Crafting
+
+1 Cruderoot Planks = 1 Cruderoot Button
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0bed6e26-b353-43c9-8139-a852d8bb0396" width="276" height="138">
+
+## Cruderoot Wall and Stripped Cruderoot Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1a826c13-333c-4127-987e-a881d41065cd" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/db93da42-9077-4903-b754-6ffda0f9d5f3" width="250" height="250">
+
+### Description
+
+A wall made up of Cruderoot Wood. Used for useful defense against enemies! Right-click on it with an axe to make the stripped variant!
+
+### Crafting
+
+6 Cruderoot Logs = 6 Cruderoot Wall and 6 Stripped Cruderoot Logs = 6 Stripped Cruderoot Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/84fbac2b-0b92-4ce6-acd7-dd472fa0e909" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/218659b3-2d49-4b3f-a206-13688376ffd0" width="276" height="138">
+
+## Cruderoot Sign
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/f2cc9c39-eff7-427a-8cb0-af91ad5b241b)
+
+### Description
+
+A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Cruderoot Planks and Skyroot Sticks.
+
+### Crafting
+
+6 Cruderoot Planks + 1 Skyroot Stick = 3 Cruderoot Signs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/14d755f6-2406-4edf-91e0-537260f4155b" width="276" height="138">
+
+## Cruderoot Leaves
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/dfd2334e-86b7-4288-ba73-1675a3f8e428" width="250" height="250">
+
+### Description
+
+The leaves that are grown from Cruderoot trees. They drop Skyroot Sticks and Cruderoot Saplings when destroyed, and drops itself when obtained with [Shears](https://minecraft.fandom.com/wiki/Shears).
+
+### Images
+
+#### Cruderoot Tree
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/29b8735c-7e4c-4e13-afb1-ff1a34945619)
+
+## Cruderoot Sapling
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/d3549348-39f5-431f-a9d2-4f69e88a9cc0)
+
+### Description
+
+The sapling that is dropped from Cruderoot trees, and grows into them. They have the appearance of green trees that look similar to [Spruce Trees](https://minecraft.fandom.com/wiki/Spruce).
+
+### Images
+
+#### Cruderoot Tree
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1385e24e-bed4-40ac-839c-e45881143237)
+
+
+
+
+
+## Conberry Log and Stripped Conberry Log
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/7dd639bb-6ec3-4a85-be1c-a86d75d7e0e0" width="250" height="250"> 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0034f853-b949-4afe-a0ba-d6388ac79c6a" width="250" height="250">
