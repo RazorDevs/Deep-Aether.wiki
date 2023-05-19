@@ -15,6 +15,267 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 ![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
 
+
+
+
+## Yagroot Log and Stripped Yagroot Log
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/eefa289c-3538-4d38-aeb6-ce954505e0ba" width="250" height="250"> 
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/82b16e0d-f077-450b-a84a-2cfdfa9d1d34" width="250" height="250">
+
+### Description
+
+The Yagroot Log can be found naturally in [Yagroot Trees](https://github.com/RazorDevs/Deep-Aether/wiki/Biomes#yagroot-trees). Right-click on it with an axe to get the stripped variant!
+
+### Images
+
+#### Yagroot Trees (where the wood comes from)
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/374b05e0-bc4a-4a57-80b0-d51249c48e22)
+
+## Yagroot Wood and Stripped Yagroot Wood
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0d74f0e7-295d-41ed-a164-0f39a39be21f" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fd233de5-fbef-4708-9e96-8ff814eb1089" width="250" height="250">
+
+### Description
+
+Yagroot Logs that look more "smooth". Right-click on it to obtain the stripped variant.
+
+#### Crafting
+
+4 Yagroot Logs = 3 Yagroot Wood or 4 Stripped Yagroot Logs = 3 Stripped Yagroot Wood
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ac44571e-9557-46b2-8cc5-fdd2c30070ed" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d1a2f421-cb22-4fa8-be5b-f141d5e0aef9" width="276" height="138">
+
+## Yagroot Planks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/59fb4ca1-3efd-436f-adce-82f74ba61900" width="250" height="250">
+
+### Description
+
+The plank version of Yagroot Wood. Is used for decoration.
+
+### Crafting
+
+1 Yagroot Log or 1 Yagroot Wood or 1 Stripped Yagroot Log or 1 Stripped Yagroot Wood = 4 Yagroot Planks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/44d5ced6-e4b7-412f-aff1-24bf85646948" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e47eb2e2-b031-4199-9e40-f68eff316370" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/998f4ac8-97b3-4ea2-9044-cb2dcef38095" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/32339927-5551-4e04-8b6c-ac080b6ae8c5" width="276" height="138">
+
+## Yagroot Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8ba6da2a-6c10-4ac1-b1a7-adc7e779924a" width="250" height="250">
+
+### Description
+
+Yagroot Planks that have been adjusted to make walking upwards much easier!
+
+### Crafting
+
+6 Yagroot Planks = 4 Yagroot Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4ac5211d-23ae-4e62-90c1-1662a91bf7c4" width="276" height="138">
+
+## Yagroot Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/89da6040-fe60-45b1-8986-33770341292c" width="250" height="250">
+
+### Description
+
+A Yagroot Plank block that has been cut in half for efficiency and to save room.
+
+### Crafting
+
+3 Yagroot Planks = 6 Yagroot Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a04be5c7-3ff9-4df5-8263-3f3e224c15ec" width="276" height="138">
+
+## Yagroot Fence
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e0c907b3-3a35-4dbc-b306-6ec746fb0bf3)
+
+### Description
+
+A construct that looks both visually appealing and keeps mobs out!
+
+### Crafting
+
+4 Yagroot Planks + 2 Skyroot Sticks = 3 Yagroot Fences
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1ed346ab-977a-4a11-9df4-66b5c213a837" width="276" height="138">
+
+## Yagroot Fence Gate
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/a741dba8-a96a-43e9-b316-e070c2942fe1)
+
+### Description
+
+A gate to your land in the form of a fence. Keeps players in and undesirable mobs out!
+
+### Crafting
+
+4 Skyroot Sticks + 2 Yagroot Planks = 1 Yagroot Fence Gate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0d0f5a78-9198-41dc-a2bb-3b4849851f43" width="276" height="138">
+
+## Yagroot Door
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/c77f5ee2-10ff-42ef-bd38-3a1e79d3d71c)
+
+### Description
+
+A door made of Yagroot wood. Used as a doorway for players and to keep out those pesky hostile mobs.
+
+### Crafting
+
+6 Yagroot Planks = 3 Yagroot Doors
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/112ecd6a-a873-4e25-a911-32d39112034a" width="276" height="138">
+
+## Yagroot Trapdoor
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fac358de-2667-4e9b-83b1-c289bbb3a0ac" width="250" height="250">
+
+### Description
+
+A trapdoor made of Yagroot wood. Used as a doorway for floors!
+
+### Crafting
+
+6 Yagroot Planks = 2 Yagroot Trapdoors
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/655d9ae4-a0e7-418c-a68d-9d47ff51ad00" width="276" height="138">
+
+## Yagroot Pressure Plate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8fbd54bf-6f32-4eec-bcab-834605a526f3" width="250" height="250">
+
+### Description
+
+A [Pressure Plate](https://minecraft.fandom.com/wiki/Pressure_Plate) that is made from Yagroot Planks. Emits a [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust) signal when pressed on.
+
+### Crafting
+
+2 Yagroot Planks = 1 Yagroot Pressure Plate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e41c738e-477c-4160-b7a7-d06a7d898f64" width="276" height="138">
+
+## Yagroot Button
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/8c01d069-c25f-4cf8-97a9-dc7d08c229cf)
+
+### Description
+
+A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Yagroot Planks. Emits a [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust) signal when pressed on.
+
+### Crafting
+
+1 Yagroot Planks = 1 Yagroot Button
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/625bc9ca-629c-4f84-af0b-7f4a9eacd8ca" width="276" height="138">
+
+## Yagroot Wall and Stripped Yagroot Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/930ecc1e-c817-416f-8860-f107e6ec07e5" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c4ad7e7f-067d-45d3-af19-21556d9e18d6" width="250" height="250">
+
+### Description
+
+A wall made up of Yagroot Wood. Used for useful defense against enemies! Right-click on it with an axe to make the stripped variant!
+
+### Crafting
+
+6 Yagroot Logs = 6 Yagroot Wall and 6 Stripped Yagroot Logs = 6 Stripped Yagroot Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4253fae1-49a9-4a2e-97f6-51f72e97da96" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4bed9fa2-246b-4707-9bc1-eaab64760155" width="276" height="138">
+
+## Yagroot Sign
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/9b05142c-a1f5-4a4b-9a5f-bc1d460adc0f)
+
+### Description
+
+A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Yagroot Planks and Skyroot Sticks.
+
+### Crafting
+
+6 Yagroot Planks + 1 Skyroot Stick = 3 Yagroot Signs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/14e13b0b-cb11-4481-b893-9fdf1bc98177" width="276" height="138">
+
+## Yagroot Leaves
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/849c5cc4-c933-4189-bac5-7565e547a415" width="250" height="250">
+
+### Description
+
+The leaves that are grown from Yagroot trees. They drop Skyroot Sticks and Yagroot Saplings when destroyed, and drops itself when obtained with [Shears](https://minecraft.fandom.com/wiki/Shears).
+
+### Images
+
+#### Yagroot Tree
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/374b05e0-bc4a-4a57-80b0-d51249c48e22)
+
+## Yagroot Roots
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/56f7427e-f630-42ce-ac7d-89b4beeac5dc" width="250" height="250">
+
+### Description
+
+Roots that protrude from Yagroot Trees and sink into Aether Mud.
+
+### Images
+
+#### Yagroot Tree
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/374b05e0-bc4a-4a57-80b0-d51249c48e22)
+
+## Muddy Yagroot Roots
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/0f67b2f2-e3cf-4c6f-8c9c-df68619d3af6" width="250" height="250">
+
+### Description
+
+Yagroot Roots that have been encased in Aether Mud
+
+### Crafting
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e9f0cd03-331a-489a-a1c8-d162fe253e5f" width="276" height="138">
+
+## Yagroot Sapling
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1c9b22c8-dd71-4b56-b84e-7c204912d424)
+
+### Description
+
+The sapling that is dropped from Yagroot trees, and grows into them. They have the appearance of tall and wide trees with bright purple leaves and vines, as well as roots!
+
+### Images
+
+#### Yagroot Tree
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/374b05e0-bc4a-4a57-80b0-d51249c48e22)
+
+## Yagroot Vine
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e9b4edfd-26a5-4c3e-8954-f7fd0c007f80)
+
+### Description
+
+Vines that grow from Yagroot Trees. They can be climed from like ladders, and drop themselves when obtained via [Shears](https://minecraft.fandom.com/wiki/Shears).
+
+### Images
+
+#### Yagroot Tree
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/374b05e0-bc4a-4a57-80b0-d51249c48e22)
+
 ## Cruderoot Log and Stripped Cruderoot Log
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6b59c5e7-e1ca-43df-9eec-b0fd0ebb4989" width="250" height="250"> 
