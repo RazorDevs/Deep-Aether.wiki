@@ -70,4 +70,4 @@ Serglow Fish Spawn Egg || Aether Quail Spawn Egg
 
 ### Aether: Lost Content
 
-Cloudium Shield || Skyjade Shield
+Cloudium Shield ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/10c7f5cc-13ab-4515-991b-4f1a0561e54d) || Skyjade Shield ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/290db11e-30ca-4e16-b4cf-3c0a96d1e3fa)
