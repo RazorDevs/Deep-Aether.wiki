@@ -65,3 +65,9 @@ Aerglow Fish Bucket ![aerglow_fish_bucket](https://user-images.githubusercontent
 ### Spawn Eggs
 
 Serglow Fish Spawn Egg || Aether Quail Spawn Egg
+
+## Mod Cross-Compatibility
+
+### Aether: Lost Content
+
+Cloudium Shield || Skyjade Shield
