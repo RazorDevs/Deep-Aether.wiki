@@ -13,10 +13,235 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 
 #### Roseroot Trees (where the wood comes from)
 
-![image](https://user-images.githubusercontent.com/107210046/236970389-5410fbb2-f2d5-411a-95fa-b5a47f654d83.png)
+![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
+![image](https://user-images.githubusercontent.com/107210046/238703290-556eee88-c899-45c6-b069-140d5a5533ec.png)
+![image](https://user-images.githubusercontent.com/107210046/238704906-b2492ca1-b60d-4493-b581-9cd7367641b0.png)
 
+## Roseroot Wood and Stripped Roseroot Wood
 
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/469ebdec-5aa9-46e2-9d6a-3428c89cc29f" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/af8adbd3-2865-4db6-b3ac-2a524e2f8e96" width="250" height="250">
 
+### Description
+
+Roseroot Logs that look more "smooth". Right-click on it to obtain the stripped variant.
+
+#### Crafting
+
+4 Roseroot Logs = 3 Roseroot Wood or 4 Stripped Roseroot Logs = 3 Stripped Roseroot Wood
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d400dc08-aae4-4baf-89c8-854e31188061" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f01011fd-c200-4ff8-9bd0-a66e4963c063" width="276" height="138">
+
+## Roseroot Planks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6c17089a-a733-43c1-9aa4-91d4a1fdab46" width="250" height="250">
+
+### Description
+
+The plank version of Roseroot Wood. Is used for decoration.
+
+### Crafting
+
+1 Roseroot Log or 1 Roseroot Wood or 1 Stripped Roseroot Log or 1 Stripped Roseroot Wood = 4 Roseroot Planks
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ac23949d-612a-40f9-bc98-24c70176ea96" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f06278e7-4c8a-43e3-af08-41a457b6fb1b" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/2e1d206e-a4f3-4503-a8e4-96de78fa073d" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/33440a76-030d-4d04-9dfa-68760c343d1e" width="276" height="138">
+
+## Roseroot Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/bbbdec54-f6bb-4326-9c6e-d8f9ee124413" width="250" height="250">
+
+### Description
+
+Roseroot Planks that have been adjusted to make walking upwards much easier!
+
+### Crafting
+
+6 Roseroot Planks = 4 Roseroot Stairs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/09179065-415f-4f46-b3ea-bac647a877d6" width="276" height="138">
+
+## Roseroot Slab
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8d1fc265-2f09-4a4b-ab7a-c6cd0e687cfa" width="250" height="250">
+
+### Description
+
+A Roseroot Plank block that has been cut in half for efficiency and to save room.
+
+### Crafting
+
+3 Roseroot Planks = 6 Roseroot Slabs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a262fde1-c2f7-40d6-80cd-798cf11ee48a" width="276" height="138">
+
+## Roseroot Fence
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/ae69f4d3-acb7-481a-8e21-6fcce63138df)
+
+### Description
+
+A construct that looks both visually appealing and keeps mobs out!
+
+### Crafting
+
+4 Roseroot Planks + 2 Skyroot Sticks = 3 Roseroot Fences
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6c027aeb-aeaf-473f-9d22-bd8f360f4753" width="276" height="138">
+
+## Roseroot Fence Gate
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/6e6e00b7-3f70-47cf-bdfc-24f6a7d13f37)
+
+### Description
+
+A gate to your land in the form of a fence. Keeps players in and undesirable mobs out!
+
+### Crafting
+
+4 Skyroot Sticks + 2 Roseroot Planks = 1 Roseroot Fence Gate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e0b9444c-36db-4c60-b058-fb4615d828d0" width="276" height="138">
+
+## Roseroot Door
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/8e822f09-1d03-4ff1-9d6a-c57e3b654486)
+
+### Description
+
+A door made of Roseroot wood. Used as a doorway for players and to keep out those pesky hostile mobs.
+
+### Crafting
+
+6 Roseroot Planks = 3 Roseroot Doors
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b4b2e6d8-a867-4007-a9b3-e336e2264a7e" width="276" height="138">
+
+## Roseroot Trapdoor
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/623bcb91-36f8-4486-b2a9-ef73f892f3ba" width="250" height="250">
+
+### Description
+
+A trapdoor made of Roseroot wood. Used as a doorway for floors!
+
+### Crafting
+
+6 Roseroot Planks = 2 Roseroot Trapdoors
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fd8dc394-c9a8-432b-9e3e-ca31e932a937" width="276" height="138">
+
+## Roseroot Pressure Plate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/078da0f1-28c0-449d-86f5-1a3764bc58b0" width="250" height="250">
+
+### Description
+
+A [Pressure Plate](https://minecraft.fandom.com/wiki/Pressure_Plate) that is made from Roseroot Planks. Emits a [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust) signal when pressed on.
+
+### Crafting
+
+2 Roseroot Planks = 1 Roseroot Pressure Plate
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8c7c4fb1-1f1d-4433-9df2-ad7a961c1062" width="276" height="138">
+
+## Roseroot Button
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/de1dc4c2-42fe-421d-99b1-a5fa68189560)
+
+### Description
+
+A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Roseroot Planks. Emits a [Redstone](https://minecraft.fandom.com/wiki/Redstone_Dust) signal when pressed on.
+
+### Crafting
+
+1 Roseroot Planks = 1 Roseroot Button
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fad3d37a-5e09-4d9b-bd8e-25e0b1382803" width="276" height="138">
+
+## Roseroot Wall and Stripped Roseroot Wall
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ef6823a2-025c-49fc-8898-3732c46884ea" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f303b782-0d16-41c3-a2ae-88302631adc2" width="250" height="250">
+
+### Description
+
+A wall made up of Roseroot Wood. Used for useful defense against enemies! Right-click on it with an axe to make the stripped variant!
+
+### Crafting
+
+6 Roseroot Logs = 6 Roseroot Wall and 6 Stripped Roseroot Logs = 6 Stripped Roseroot Walls
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/bcd0ca8d-a1a8-4efa-af23-b2ee41e94967" width="276" height="138">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/caaa1b3c-63b1-4600-9289-e748d9809f7c" width="276" height="138">
+
+## Roseroot Sign
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/d3038322-cb6c-49f4-9d3d-9b4ebcde20e2)
+
+### Description
+
+A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Roseroot Planks and Skyroot Sticks.
+
+### Crafting
+
+6 Roseroot Planks + 1 Skyroot Stick = 3 Roseroot Signs
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e27d52eb-fc57-4ea2-82c8-166e2ebe0d07" width="276" height="138">
+
+## Flowering Roseroot Leaves and Flowering Blue Roseroot Leaves
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5c3c14a8-cfd2-4df5-9cbd-bf7195937d77" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/3ad7a142-3550-4a0a-a5f6-356c80427595" width="250" height="250">
+
+### Description
+
+The leaves that are grown from Roseroot trees. They drop Skyroot Sticks, Aerglow Petals, and Roseroot Saplings when destroyed, and drops itself (Cyan and Blue variants) when obtained with [Shears](https://minecraft.fandom.com/wiki/Shears). They also glow in the dark.
+
+### Images
+
+#### Roseroot Tree
+
+![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
+![image](https://user-images.githubusercontent.com/107210046/238703290-556eee88-c899-45c6-b069-140d5a5533ec.png)
+![image](https://user-images.githubusercontent.com/107210046/238704906-b2492ca1-b60d-4493-b581-9cd7367641b0.png)
+
+## Roseroot Leaves and Blue Roseroot Leaves
+
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8227ae3a-cd9b-4238-9c0f-4873e4eda421" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/08400bd7-acc3-443c-8100-ec43ce70197a" width="250" height="250">
+
+### Description
+
+The leaves that are grown from Roseroot trees. They drop Skyroot Sticks and Roseroot Saplings when destroyed, and drops itself (Cyan and Blue variants) when obtained with [Shears](https://minecraft.fandom.com/wiki/Shears).
+
+### Images
+
+#### Roseroot Tree
+
+![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
+![image](https://user-images.githubusercontent.com/107210046/238703290-556eee88-c899-45c6-b069-140d5a5533ec.png)
+![image](https://user-images.githubusercontent.com/107210046/238704906-b2492ca1-b60d-4493-b581-9cd7367641b0.png)
+
+## Roseroot Sapling and Blue Roseroot Sapling
+
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/2c554184-284e-4d16-9ddd-5a668f205e96)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/470671c5-748e-4fc0-a5a6-aa54b26ca151)
+
+### Description
+
+The saplings that are dropped from Roseroot trees, and grow into them. They have the appearance of cyan and/or blue trees that protrude upward and can get very tall.
+
+### Images
+
+#### Roseroot Tree
+
+![image](https://user-images.githubusercontent.com/107210046/236352676-f4ff277a-2415-464f-b3b0-5f7abf9e4c7e.png)
+![image](https://user-images.githubusercontent.com/107210046/238703290-556eee88-c899-45c6-b069-140d5a5533ec.png)
+![image](https://user-images.githubusercontent.com/107210046/238704906-b2492ca1-b60d-4493-b581-9cd7367641b0.png)
 
 ## Yagroot Log and Stripped Yagroot Log
 
