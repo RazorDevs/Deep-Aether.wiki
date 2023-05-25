@@ -1093,7 +1093,7 @@ Aether Dirt mixed with Water to create Aether Mud! Is found everywhere in the Ya
 
 ## Packed Aether Mud
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6f144169-6077-4e2b-b57f-d0b83b988a91" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ee5acc3f-45b5-4723-bd44-48788489f6ee" width="250" height="250">
 
 ### Description
 
@@ -1107,7 +1107,7 @@ Aether Mud that has been condensed and packed thanks to combining it with natura
 
 ## Aether Mud Bricks
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/62d7d4f6-8648-4aae-8d7a-8c497da4cba3" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e37168f1-f5e9-4712-b1ed-1814defbd846" width="250" height="250">
 
 ### Description
 
@@ -1121,7 +1121,7 @@ Crafted from Aether Mud, this is the Aether equivalent of [Mud Bricks](https://m
 
 ## Aether Mud Brick Stairs
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5ba44a13-37b7-4914-9194-2e9405b3d387" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1bd9d094-c734-443c-b62e-950b41c5d66b" width="250" height="250">
 
 ### Description
 
@@ -1135,7 +1135,7 @@ An Aether Mud Bricks block that has been cut into stairs! Used for decoration pu
 
 ## Aether Mud Brick Slab
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ec6c9c70-4430-42f7-b0f0-b7424864cc6d" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e1f6efd9-92ac-4318-8c54-eccbf5319be2" width="250" height="250">
 
 ### Description
 
@@ -1149,7 +1149,7 @@ An Aether Mud Bricks block that has been cut in half! Used for decoration purpos
 
 ## Aether Mud Brick Wall
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/39b00ad8-fb10-4ae4-84c5-50f78d3da6de" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/38ccbe7a-a945-4637-a2d5-4d812e3575d8" width="250" height="250">
 
 ### Description
 
