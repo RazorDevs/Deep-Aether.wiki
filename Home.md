@@ -64,7 +64,7 @@ Aerglow Fish Bucket ![aerglow_fish_bucket](https://user-images.githubusercontent
 
 ### Spawn Eggs
 
-Serglow Fish Spawn Egg || Aether Quail Spawn Egg
+Aerglow Fish Spawn Egg || Aether Quail Spawn Egg
 
 ## Mod Cross-Compatibility
 
