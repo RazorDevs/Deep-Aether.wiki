@@ -64,7 +64,7 @@ Aerglow Fish Bucket ![aerglow_fish_bucket](https://user-images.githubusercontent
 
 ### Spawn Eggs
 
-Aerglow Fish Spawn Egg ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1263edf6-a9b8-4bfc-8347-463d6ed0993a) || Aether Quail Spawn Egg ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/be51d3c7-b56d-4c00-927a-f671d4547c50)
+[Aerglow Fish Spawn Egg](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Items#aerglow-fish-spawn-egg) ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/1263edf6-a9b8-4bfc-8347-463d6ed0993a) || [Aether Quail Spawn Egg](https://github.com/RazorDevs/Deep-Aether/wiki/Deep-Aether-Items#aether-quail-spawn-egg) ![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/be51d3c7-b56d-4c00-927a-f671d4547c50)
 
 ## Mod Cross-Compatibility
 
