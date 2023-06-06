@@ -6,7 +6,7 @@
 
 ### Description
 
-A [spawn egg[(https://minecraft.fandom.com/wiki/Spawn_Egg) that spawns the Aerglow Fish. Exclusive to [creative mode](https://minecraft.fandom.com/wiki/Creative).
+A [spawn egg](https://minecraft.fandom.com/wiki/Spawn_Egg) that spawns the Aerglow Fish. Exclusive to [creative mode](https://minecraft.fandom.com/wiki/Creative).
 
 ## Aether Quail Spawn Egg
 
@@ -14,4 +14,4 @@ A [spawn egg[(https://minecraft.fandom.com/wiki/Spawn_Egg) that spawns the Aergl
 
 ### Description
 
-A [spawn egg[(https://minecraft.fandom.com/wiki/Spawn_Egg) that spawns the Aether Quail. Exclusive to [creative mode](https://minecraft.fandom.com/wiki/Creative).
+A [spawn egg](https://minecraft.fandom.com/wiki/Spawn_Egg) that spawns the Aether Quail. Exclusive to [creative mode](https://minecraft.fandom.com/wiki/Creative).
