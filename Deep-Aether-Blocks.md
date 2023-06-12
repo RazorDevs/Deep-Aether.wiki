@@ -911,7 +911,7 @@ A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Conberry Planks and S
 
 ## Conberry Leaves
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4cfa54d8-0855-4041-84b5-7b312bbc0519" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f973bef1-470c-4854-abd4-e5e304a287b7" width="250" height="250">
 
 ### Description
 
