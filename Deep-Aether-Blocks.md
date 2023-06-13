@@ -194,8 +194,8 @@ A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Roseroot Planks and S
 
 ## Flowering Roseroot Leaves and Flowering Blue Roseroot Leaves
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5c3c14a8-cfd2-4df5-9cbd-bf7195937d77" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/3ad7a142-3550-4a0a-a5f6-356c80427595" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4ef4ce72-89df-47d2-ab80-0a368f581413" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a4353fee-2c93-4168-bf8c-9612a400772b" width="250" height="250">
 
 ### Description
 
@@ -211,8 +211,8 @@ The leaves that are grown from Roseroot trees. They drop Skyroot Sticks, Aerglow
 
 ## Roseroot Leaves and Blue Roseroot Leaves
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/8227ae3a-cd9b-4238-9c0f-4873e4eda421" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/08400bd7-acc3-443c-8100-ec43ce70197a" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/db091ddd-fbfd-4a85-83c6-345303f58966" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1788e18c-9562-4d86-bc72-a06eeec18dea" width="250" height="250">
 
 ### Description
 
@@ -693,7 +693,7 @@ A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Cruderoot Planks and 
 
 ## Cruderoot Leaves
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/dfd2334e-86b7-4288-ba73-1675a3f8e428" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/9e9de9de-c291-4979-a493-45ef355982f5" width="250" height="250">
 
 ### Description
 
