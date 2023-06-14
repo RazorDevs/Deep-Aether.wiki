@@ -435,7 +435,7 @@ A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Yagroot Planks and Sk
 
 ## Yagroot Leaves
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/849c5cc4-c933-4189-bac5-7565e547a415" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b1edc5f2-8bfa-4d07-93b8-899efde0d844" width="250" height="250">
 
 ### Description
 
@@ -489,11 +489,11 @@ The sapling that is dropped from Yagroot trees, and grows into them. They have t
 
 ## Yagroot Vine
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e9b4edfd-26a5-4c3e-8954-f7fd0c007f80)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/9d43f2f8-6cd5-4a3a-9ce9-41c7eb8802bf)
 
 ### Description
 
-Vines that grow from Yagroot Trees. They can be climed from like ladders, and drop themselves when obtained via [Shears](https://minecraft.fandom.com/wiki/Shears).
+Vines that grow from Yagroot Trees. They can be climbed up and down like ladders, and drop themselves when obtained via [Shears](https://minecraft.fandom.com/wiki/Shears).
 
 ### Images
 
@@ -503,8 +503,8 @@ Vines that grow from Yagroot Trees. They can be climed from like ladders, and dr
 
 ## Cruderoot Log and Stripped Cruderoot Log
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6b59c5e7-e1ca-43df-9eec-b0fd0ebb4989" width="250" height="250"> 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/7f9d8ece-899a-4462-988b-44f4cfee04c0" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/94b916e6-e481-48ae-9553-a61e12ec32c8" width="250" height="250"> 
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b01410c7-6551-484e-9bc3-4191db1099e6" width="250" height="250">
 
 ### Description
 
@@ -518,8 +518,8 @@ The Cruderoot Log can be found naturally in [Cruderoot Trees](https://github.com
 
 ## Cruderoot Wood and Stripped Cruderoot Wood
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/89b00ce5-884f-411b-a37a-90279046d655" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/775d2ed8-e8c6-4a10-a705-feea789ae81a" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5f4fe152-abf8-41a8-ace7-2d4f36ad2134" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5de50c6c-dfe8-4bdc-8b0d-81dfb0e666a2" width="250" height="250">
 
 ### Description
 
@@ -534,7 +534,7 @@ Cruderoot Logs that look more "smooth". Right-click on it to obtain the stripped
 
 ## Cruderoot Planks
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d4a3e066-377f-43a1-8824-f1603b5f6532" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/65f44f68-e84b-49d3-9362-ec9455740ab7" width="250" height="250">
 
 ### Description
 
@@ -551,7 +551,7 @@ The plank version of Cruderoot Wood. Is used for decoration.
 
 ## Cruderoot Stairs
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/fbe9373b-eedb-403d-b2fb-088d15b350cf" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6b3d7a3a-0e49-4807-a5e9-53c14386f2c0" width="250" height="250">
 
 ### Description
 
@@ -565,7 +565,7 @@ Cruderoot Planks that have been adjusted to make walking upwards much easier!
 
 ## Cruderoot Slab
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/d5a066e7-f3c3-4f5a-af8a-e2b3262c10c7" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/a3c23c12-2b34-4518-8508-ef84c314b3e7" width="250" height="250">
 
 ### Description
 
@@ -579,7 +579,7 @@ A Cruderoot Plank block that has been cut in half for efficiency and to save roo
 
 ## Cruderoot Fence
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/10f44103-4179-4b0d-a5ab-8d178575049b)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/62f0fe27-7144-4503-abfd-87058e2e6665)
 
 ### Description
 
@@ -593,7 +593,7 @@ A construct that looks both visually appealing and keeps mobs out!
 
 ## Cruderoot Fence Gate
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/5f1bd124-9af9-43b7-9158-5ad63461d466)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/357de858-dbc3-4e87-b5a6-f958916c2701)
 
 ### Description
 
@@ -607,7 +607,7 @@ A gate to your land in the form of a fence. Keeps players in and undesirable mob
 
 ## Cruderoot Door
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/e0c930da-4491-4ffb-94f8-76778b02ab59)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/af6f3cbc-f631-4ec7-b3ef-bd306609bd31)
 
 ### Description
 
