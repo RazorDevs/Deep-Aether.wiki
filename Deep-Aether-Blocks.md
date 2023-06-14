@@ -911,7 +911,7 @@ A [Sign](https://minecraft.fandom.com/wiki/Sign) made from Conberry Planks and S
 
 ## Conberry Leaves
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f973bef1-470c-4854-abd4-e5e304a287b7" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/e6b9f993-3dcd-40c2-a5b0-dfa739b6d8c4" width="250" height="250">
 
 ### Description
 
@@ -925,7 +925,7 @@ The leaves that are grown from Conberry trees. They drop Skyroot Sticks and Conb
 
 ## Conberry Sapling
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/3942db14-4192-4121-b50f-412be6b8c20f)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/7d2b699d-fd26-4b92-925b-36098e3412b1)
 
 ### Description
 
