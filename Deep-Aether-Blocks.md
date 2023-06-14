@@ -621,7 +621,7 @@ A door made of Cruderoot wood. Used as a doorway for players and to keep out tho
 
 ## Cruderoot Trapdoor
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b269edba-51a0-4036-b666-8272d92f6c11" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1ee09f43-b897-40ab-9cf4-9cdf9b9fa602" width="250" height="250">
 
 ### Description
 
@@ -635,7 +635,7 @@ A trapdoor made of Cruderoot wood. Used as a doorway for floors!
 
 ## Cruderoot Pressure Plate
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/19970476-a928-41fc-9e9b-4cb78ff47659" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/c55c3900-e741-424a-8234-755b9e269afd" width="250" height="250">
 
 ### Description
 
@@ -649,7 +649,7 @@ A [Pressure Plate](https://minecraft.fandom.com/wiki/Pressure_Plate) that is mad
 
 ## Cruderoot Button
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/bca2e818-87b6-4ccc-b03e-729fcd796ac4)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/f196de63-5e86-4283-b00c-e8cdcc11b3d3)
 
 ### Description
 
@@ -663,8 +663,8 @@ A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Cruderoot
 
 ## Cruderoot Wall and Stripped Cruderoot Wall
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1a826c13-333c-4127-987e-a881d41065cd" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/db93da42-9077-4903-b754-6ffda0f9d5f3" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/7201fefb-5f4e-4dd1-b16a-f02035a4738c" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/147023f3-d02a-4cd7-9941-9d0b3e5c2b58" width="250" height="250">
 
 ### Description
 
@@ -679,7 +679,7 @@ A wall made up of Cruderoot Wood. Used for useful defense against enemies! Right
 
 ## Cruderoot Sign
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/f2cc9c39-eff7-427a-8cb0-af91ad5b241b)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/8d31b44c-0fe2-42da-8201-dd32e8254951)
 
 ### Description
 
@@ -707,7 +707,7 @@ The leaves that are grown from Cruderoot trees. They drop Skyroot Sticks and Cru
 
 ## Cruderoot Sapling
 
-![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/d3549348-39f5-431f-a9d2-4f69e88a9cc0)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/36ac4282-a6cd-4def-90e1-681ef6a6e5cf)
 
 ### Description
 
