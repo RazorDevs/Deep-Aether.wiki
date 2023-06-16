@@ -3,7 +3,7 @@
 ## Roseroot Log and Stripped Roseroot Log
 
 <img src="https://user-images.githubusercontent.com/107210046/236642858-543cb3cf-ab03-49dc-8144-c02692c3a09b.png" width="250" height="250"> 
-<img src="https://user-images.githubusercontent.com/107210046/236642873-d73a4b55-6ea1-48c9-b987-5594cab295f0.png" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/288448ec-3faa-460e-bdc6-f7b68f4cee0c" width="250" height="250">
 
 ### Description
 
@@ -20,7 +20,7 @@ The Roseroot Log can be found naturally in [Roseroot Trees](https://github.com/R
 ## Roseroot Wood and Stripped Roseroot Wood
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/469ebdec-5aa9-46e2-9d6a-3428c89cc29f" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/af8adbd3-2865-4db6-b3ac-2a524e2f8e96" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/61cd0752-11b1-44b4-a8d5-18bbd37a4e71" width="250" height="250">
 
 ### Description
 
@@ -165,7 +165,7 @@ A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Roseroot 
 ## Roseroot Wall and Stripped Roseroot Wall
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/ef6823a2-025c-49fc-8898-3732c46884ea" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f303b782-0d16-41c3-a2ae-88302631adc2" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/07d2733b-326f-4656-95f2-574c37632c91" width="250" height="250">
 
 ### Description
 
