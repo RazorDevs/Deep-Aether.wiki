@@ -1023,7 +1023,7 @@ They are a flowering plant that spawns on top of Aether Mud exclusively in the Y
 
 ## Golden Grass Block and Golden Dirt Path
 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/6190cc63-04f9-40b7-8081-e7d3d4e18f7c" width="500" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/04094321-2163-45e1-a6a1-911f17f0b94b" width="500" height="250">
 
 ### Description
 
