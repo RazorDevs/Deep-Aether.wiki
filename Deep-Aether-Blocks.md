@@ -504,7 +504,7 @@ Vines that grow from Yagroot Trees. They can be climbed up and down like ladders
 ## Cruderoot Log and Stripped Cruderoot Log
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/94b916e6-e481-48ae-9553-a61e12ec32c8" width="250" height="250"> 
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/b01410c7-6551-484e-9bc3-4191db1099e6" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/1d10f6cb-98aa-4a69-8806-7e86db7185b2" width="250" height="250">
 
 ### Description
 
@@ -519,7 +519,7 @@ The Cruderoot Log can be found naturally in [Cruderoot Trees](https://github.com
 ## Cruderoot Wood and Stripped Cruderoot Wood
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5f4fe152-abf8-41a8-ace7-2d4f36ad2134" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/5de50c6c-dfe8-4bdc-8b0d-81dfb0e666a2" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/f725c2c6-a405-4b15-ad68-f3ed39c64dc3" width="250" height="250">
 
 ### Description
 
@@ -664,7 +664,7 @@ A [Button](https://minecraft.fandom.com/wiki/Button) that is made from Cruderoot
 ## Cruderoot Wall and Stripped Cruderoot Wall
 
 <img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/7201fefb-5f4e-4dd1-b16a-f02035a4738c" width="250" height="250">
-<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/147023f3-d02a-4cd7-9941-9d0b3e5c2b58" width="250" height="250">
+<img src="https://github.com/RazorDevs/Deep-Aether/assets/107210046/4214edc8-565e-43cd-b4ba-2c66a2422218" width="250" height="250">
 
 ### Description
 
