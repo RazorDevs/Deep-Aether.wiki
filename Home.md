@@ -1,4 +1,4 @@
-![image](https://cdn.discordapp.com/attachments/1045643746089373747/1104824924520063126/image.png)
+![image](https://github.com/RazorDevs/Deep-Aether/assets/107210046/946b8a25-72fd-4b2c-8951-c60e361dd0bc)
 
 # Welcome to the Deep-Aether Wiki!
 
