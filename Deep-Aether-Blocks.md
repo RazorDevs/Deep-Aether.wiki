@@ -1658,7 +1658,7 @@ A block made out of a bunch of Skyjade Gemstones. Can be used for decoration!
 
 ### Description
 
-An extremely rare ore that spawns exclusively in Cold Aerclouds as opposed to Holystone. Cloudium is the Aether Equivalent of [Netherite](https://minecraft.fandom.com/wiki/Netherite).
+An extremely rare ore that spawns exclusively in Cold Aerclouds as opposed to Holystone. Stratus is the Aether Equivalent of [Netherite](https://minecraft.fandom.com/wiki/Netherite).
 
 ### Images
 
@@ -1666,17 +1666,17 @@ An extremely rare ore that spawns exclusively in Cold Aerclouds as opposed to Ho
 
 ![image](https://user-images.githubusercontent.com/107210046/236971711-d9f469ba-05a2-4641-8800-8f87cb55cf7f.png)
 
-## Block of Cloudium
+## Block of Stratus
 
 <img src="https://user-images.githubusercontent.com/107210046/236969560-95bddfa7-35fd-44a1-a8f8-35bec5f4a0bb.png" width="250" height="250">
 
 ### Description
 
-A block made up of Cloudium Ingots. Is very sturdy and can be used for both decoration and protection!
+A block made up of Stratus Ingots. Is very sturdy and can be used for both decoration and protection!
 
 ### Crafting
 
-9 Cloudium Ingots = 1 Block of Cloudium
+9 Stratus Ingots = 1 Block of Stratus
 
 <img src="https://user-images.githubusercontent.com/107210046/236970013-457a7788-f000-4e6e-9f3e-fba132d64517.png" width="276" height="138">
 
